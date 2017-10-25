@@ -1,4 +1,4 @@
-# 5kmRun.bg Application
+# Support Information
 
 ## Requirements
 
